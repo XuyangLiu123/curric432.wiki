@@ -1,4 +1,4 @@
-## About Me
+## About Me Xuyang Liu (Leo)
 Hi!! My name is Xuyang Liu and you can just call me Leo! I am a computer science and data science major senior student.
 ## Types of games 
 I am more inclined to create video games, and I hope that the games we produce will be more strategic. Of course, I can also fully accept making board games.
